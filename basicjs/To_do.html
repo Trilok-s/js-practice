@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    div{
+        text-align: center;
+        box-shadow: 100px;
+    
+    }
+</style>
+    
+</head>
+<body style="background-color: antiquewhite;" >
+<div >
+    <h3>My To-Do List</h3>
+    <input type="text" placeholder="Enter a task">
+    <button id="addbtn">Add</button>
+    </div>
+
+    <script>
+        let addBtn = document.getElementById("addbtn")
+
+        addBtn.addEventListener("click", function(){
+            let value = prompt("Enter task");
+
+            if(value != "" && value != null){
+                let task = document.createElement("task");
+                task.textContent = value
+                list.appendChild(task);
+            }
+        });
+
+
+    </script>
+    
+</body>
+</html>
